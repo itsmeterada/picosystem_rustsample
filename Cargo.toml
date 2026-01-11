@@ -1,0 +1,26 @@
+[package]
+name = "picosystem_rustsample"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cortex-m = "0.7"
+cortex-m-rt = "0.7"
+embedded-hal = "1.0"
+rp2040-hal = { version = "0.10", features = ["rt", "critical-section-impl"] }
+rp2040-boot2 = "0.3"
+fugit = "0.3"
+panic-halt = "1.0"
+pio = "0.2"
+pio-proc = "0.2"
+
+[profile.dev]
+opt-level = "s"
+debug = true
+panic = "abort"
+
+[profile.release]
+opt-level = "s"
+lto = true
+debug = false
+panic = "abort"

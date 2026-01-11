@@ -33,7 +33,7 @@ elf2uf2-rs target/thumbv6m-none-eabi/release/picosystem_rustsample picosystem_ru
 
 ## Flash
 
-1. Hold the BOOTSEL button on the PicoSystem while connecting USB
+1. Hold the X button while turning on the power to enter bootloader mode
 2. Copy `picosystem_rustsample.uf2` to the mounted RPI-RP2 drive
 
 ## Project Structure
